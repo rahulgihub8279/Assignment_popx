@@ -6,7 +6,7 @@ export default function Register() {
     <div className="container">
       <div className="login">
         <div className="homediv">
-          <p className="popx">Create your PopX account</p>
+          <p className="popx" style={{maxWidth:"200px"}}> Create your PopX account</p>
         </div>
 
         <div className="input">

@@ -10,10 +10,10 @@
 .container {
   width: 375px;
   height: 812px;
-  margin: auto;
-  /* UI Properties */
+  margin: auto; 
   background: #f7f8f9 0% 0% no-repeat padding-box;
   opacity: 1;
+  border: 2px solid #e3e3e3;
 }
 .home {
   position: relative;
@@ -53,6 +53,7 @@
 .loginbtn {
   background: #6c25ff4b 0% 0% no-repeat padding-box;
   color: #1d2226;
+  font-weight: bold;
 }
 .create {
   background: #6c25ff 0% 0% no-repeat padding-box;
@@ -63,7 +64,7 @@
   padding: 20px;
   padding-top: 40px;
   height: 812px;
-}
+  font-weight :bold}
 .input {
   font-size: 13px;
   color: #6c25ff;
@@ -104,9 +105,9 @@
   color: red;
 }
 .radioq {
-  font-size: 13px;
+  font-size: 15px;
   color: #1d2226;
-  margin-bottom: 10px;
+  margin-bottom: 18px;
 }
 .radio-group {
   display: flex;

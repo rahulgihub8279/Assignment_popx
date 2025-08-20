@@ -1,10 +1,4 @@
-# PopX - React Application
-
-A pixel-perfect implementation of the PopX mobile interface based on provided Adobe XD designs, built with React and Vite.
-
-
-
-## Features
+# PopX - React Application Features
 
 - Welcome screen with login/create account options
 - User login page
@@ -32,25 +26,6 @@ A pixel-perfect implementation of the PopX mobile interface based on provided Ad
 - CSS3 (no external UI libraries)
 - JavaScript (ES6+)
 
-## 📁 Folder Structure
-
-```bash
-client/
-    ├── public/
-    │ └── index.html
-    ├── src/
-    │ ├── components/
-    │ │ ├── Home.jsx
-    │ │ ├── Login.jsx
-    │ │ ├── Register.jsx
-    │ │ └── Account.jsx
-    │ ├── App.jsx
-    │ ├── main.jsx
-    │ └── index.css
-    ├── package.json
-    └── vite.config.js
-```
-
 ## 🛠️ Installation
 
 1. **Clone the repository:**
@@ -71,14 +46,5 @@ npm install
 ```bash
 npm run dev
 ```
-- Open your browser and go to http://localhost:5173 (or the port shown in terminal).
 
-
-## 🚀 Deployment
-
-- Live Demo: The application is hosted on Netlify.
-- Access it here: https://app-popx.netlify.app/
-
-## 📌 Author
-- 💻 Developed by Dhruv Jaiswal
-- 🚀 Happy Coding! 🎉
+4. Open your browser and go to http://localhost:5173 (or the port shown in terminal).
