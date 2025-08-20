@@ -10,21 +10,17 @@
 ## Pages
 
 1. **Home** (`/`)
-   - Entry point with options to login or create account
 2. **Login** (`/login`)
-   - Email and password login form
-3. **Register** (`/register`)
-   - Complete registration form with all required fields
+3. **Register** (`/register`) 
 4. **Account** (`/account`)
-   - Displays user profile and account information
-
+5. 
 ## Technologies Used
 
 - React 18
-- React Router 6
+- React Router dom
 - Vite
-- CSS3 (no external UI libraries)
-- JavaScript (ES6+)
+- CSS
+- JavaScript
 
 ## 🛠️ Installation
 
